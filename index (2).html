@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Moving into 2026 🚀</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', sans-serif; }
+    body {
+      background: linear-gradient(120deg, #0f2027, #203a43, #2c5364);
+      color: #fff;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+    header {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      text-align: center;
+      position: relative;
+    }
+    h1 { font-size: 3rem; margin-bottom: 1rem; }
+    p { opacity: 0.9; margin-bottom: 2rem; }
+    button {
+      padding: 12px 24px;
+      border: none;
+      border-radius: 30px;
+      font-size: 1rem;
+      cursor: pointer;
+      background: #ffcc00;
+      color: #000;
+      transition: transform 0.2s ease;
+    }
+    button:hover { transform: scale(1.1); }
+
+    .prank { position: absolute; }
+
+    section { padding: 80px 10%; }
+
+    .media-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    img, video {
+      width: 100%;
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px;
+      opacity: 0.7;
+      font-size: 0.9rem;
+    }
+
+    .heart {
+      position: fixed;
+      bottom: -20px;
+      font-size: 20px;
+      animation: floatUp 6s linear infinite;
+      opacity: 0.7;
+    }
+
+    @keyframes floatUp {
+      from { transform: translateY(0) scale(1); }
+      to { transform: translateY(-110vh) scale(1.6); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Moving into 2026 with You ❤️</h1>
+  <p>Aloo Aloooooo Jiya… Uhmm Chutuu 🥺💖 just trust me for a moment.</p>
+  <button id="startBtn" class="prank">Click if you trust me, Chutuu 🫶</button>
+  <p id="fakeMsg" style="margin-top:20px; opacity:0; transition:0.5s;">Loading something important…</p>
+</header>
+
+<audio id="bgMusic" preload="auto">
+  <source src="darkhast.mp3" type="audio/mpeg">
+</audio>
+
+<section>
+  <h2>📸 Us Being Us....hehehehehehe</h2>
+  <p style="margin: 16px 0 32px;">Every picture has a story… and I love ours 🥹</p>
+  <div class="media-grid">
+  <img src="1.jpeg" alt="Us 1">
+  <img src="2.jpeg" alt="Us 2">
+  <img src="3.jpeg" alt="Us 3">
+  <img src="4.jpeg" alt="Us 4">
+  <img src="5.jpeg" alt="Us 5">
+</div>
+</section>
+
+<section>
+  <h2>💌 A Note Just for You</h2>
+  <p style="margin-top:16px; max-width:720px; line-height:1.8;">Jiya… my Chutuu ❤️<br><br>
+  You’re the soft calm in my loud world. The smile I look for without realizing it. If life ever feels heavy, I hope you remember this — you are deeply loved, chosen every single day, and never alone.<br><br>
+  I don’t promise perfection, but I promise effort, honesty, silly jokes, random hugs, and a hand that won’t let go. Moving into 2026, I don’t want big things… I just want <em>you</em>, next to me, as we figure everything out together 🥹💖</p>
+<p style="margin-top:16px; max-width:720px; line-height:1.8;">
+2023 se hum saath hain, aur lagta hai jaise waqt quietly humare saath chal raha ho.
+Zyada promises nahi, zyada words bhi nahi — bas ek comfort sa hai tumhare saath.
+Ab jab 2026 aa raha hai, toh excitement se zyada sukoon feel hota hai.
+Kyuki pata hai, jo bhi aage aaye… hum milke face kar lenge.
+simplicity, softness, aur Tera saath —
+yeh sab mere liye kaafi hai."
+
+Bas itna kehna tha:
+I’m glad it’s you, and I’m glad we’re moving ahead together."
+</section>
+
+<section id="finalMoment" style="text-align:center; padding-top:100px;">
+  <h2 style="font-size:2.2rem;">🌙 Just one last thing…</h2>
+  <p id="fadeLine" style="margin-top:30px; font-size:1.2rem; max-width:720px; margin-left:auto; margin-right:auto; opacity:0; transition:opacity 3s ease; line-height:1.9;">
+    If the world ever feels too loud, too heavy, or too much…<br>
+    come back here, Chutuu.<br>
+    I’ll always be waiting for you 🤍
+  </p>
+
+  <div id="hugBox" style="margin-top:60px; display:none;">
+    <h3 style="font-size:1.8rem;">🤍 Come here</h3>
+    <p style="margin-top:12px; opacity:0.9;">I owe you a hug… actually, many 🫂</p>
+  </div>
+</section>
+
+<footer>
+  <p>Plot twist: this website is just an excuse to tell you…</p>
+  <h3 style="margin-top:10px;">I know You r Thinking why is This, But it is what it is</h3>
+  <p style="margin-top:16px; font-size:0.85rem;">— Yours, always</p>
+</footer>
+
+<script>
+  const btn = document.getElementById('startBtn');
+  const fakeMsg = document.getElementById('fakeMsg');
+  const fadeLine = document.getElementById('fadeLine');
+  const hugBox = document.getElementById('hugBox');
+
+  btn.addEventListener('mouseover', () => {
+    const x = Math.random() * (window.innerWidth - 160);
+    const y = Math.random() * (window.innerHeight - 80);
+    btn.style.left = x + 'px';
+    btn.style.top = y + 'px';
+  });
+
+  btn.addEventListener('click', () => {
+    const music = document.getElementById('bgMusic');
+    music.volume = 1.0;
+    music.play();
+
+    fakeMsg.style.opacity = 1;
+    fakeMsg.innerText = 'Loading trust test… 😈';
+
+    setTimeout(() => {
+      fakeMsg.innerText = 'Okay okay… I’m sorry Chutuu 😭';
+    }, 1500);
+
+    setTimeout(() => {
+      alert('❤️ Jiya ❤️\nI choose you — softly, safely, forever.');
+
+      btn.classList.remove('prank');
+      btn.style.position = 'static';
+      fakeMsg.innerText = 'You passed. Come here 🫂❤️';
+
+      fadeLine.style.opacity = 1;
+
+      setTimeout(() => {
+        hugBox.style.display = 'block';
+      }, 3000);
+
+      setInterval(() => {
+        const heart = document.createElement('div');
+        heart.className = 'heart';
+        heart.innerText = '🤍';
+        heart.style.left = Math.random() * 100 + 'vw';
+        heart.style.animationDuration = 4 + Math.random() * 3 + 's';
+        document.body.appendChild(heart);
+
+        setTimeout(() => heart.remove(), 6000);
+      }, 400);
+
+    }, 3000);
+  });
+</script>
+
+</body>
+</html>
+
